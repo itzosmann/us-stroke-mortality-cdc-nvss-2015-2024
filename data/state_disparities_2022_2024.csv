@@ -1,0 +1,51 @@
+rank,state_abbr,state_name,stroke_belt,aamr_2015_2017,aamr_2019_2021,aamr_2022_2024,pct_change_2015_to_2024
+1,DE,Delaware,False,82.7,100.3,118.8,43.65
+2,MS,Mississippi,True,99.5,105.9,101.8,2.31
+3,AL,Alabama,True,99.4,103.9,97.2,-2.21
+4,LA,Louisiana,True,89.9,92.2,95.7,6.45
+5,AR,Arkansas,True,87.9,86.5,93.1,5.92
+6,NC,North Carolina,True,84.6,85.6,91.9,8.63
+7,OH,Ohio,False,80.2,88.2,91.1,13.59
+8,FL,Florida,False,73.2,84.2,88.0,20.22
+9,OR,Oregon,False,74.7,81.0,87.6,17.27
+10,MI,Michigan,False,75.0,84.0,87.5,16.67
+11,SC,South Carolina,True,88.5,86.5,86.8,-1.92
+12,TN,Tennessee,True,88.4,85.1,85.0,-3.85
+13,MD,Maryland,False,76.3,85.2,84.5,10.75
+14,GA,Georgia,True,86.0,85.8,84.1,-2.21
+15,IL,Illinois,False,74.6,81.0,83.7,12.2
+16,IN,Indiana,True,76.8,81.1,81.1,5.6
+17,WV,West Virginia,False,82.5,75.9,80.3,-2.67
+18,KY,Kentucky,True,78.0,84.4,79.9,2.44
+19,VA,Virginia,True,73.6,77.7,79.9,8.56
+20,TX,Texas,False,81.5,80.1,79.0,-3.07
+21,DC,District of Columbia,False,73.1,78.1,75.9,3.83
+22,OK,Oklahoma,False,82.9,78.9,75.2,-9.29
+23,CA,California,False,71.7,76.6,75.1,4.74
+24,MO,Missouri,False,79.0,76.9,75.1,-4.94
+25,HI,Hawaii,False,70.7,77.2,74.7,5.66
+26,NV,Nevada,False,70.2,77.4,73.0,3.99
+27,KS,Kansas,False,74.4,71.1,71.0,-4.57
+28,NM,New Mexico,False,66.2,67.8,70.8,6.95
+29,WA,Washington,False,69.3,69.6,69.2,-0.14
+30,WI,Wisconsin,False,66.2,67.5,68.8,3.93
+31,ID,Idaho,False,72.8,70.0,68.6,-5.77
+32,PA,Pennsylvania,False,72.6,70.9,68.4,-5.79
+33,CO,Colorado,False,68.7,68.2,65.9,-4.08
+34,NE,Nebraska,False,63.8,67.2,65.8,3.13
+35,SD,South Dakota,False,68.5,66.6,64.8,-5.4
+36,AK,Alaska,False,71.8,71.7,64.2,-10.58
+37,AZ,Arizona,False,59.1,63.8,63.4,7.28
+38,MN,Minnesota,False,63.9,64.3,63.3,-0.94
+39,UT,Utah,False,73.4,65.7,63.2,-13.9
+40,IA,Iowa,False,63.7,63.3,61.4,-3.61
+41,ME,Maine,False,67.7,62.9,60.7,-10.34
+42,NH,New Hampshire,False,54.2,57.2,60.2,11.07
+43,WY,Wyoming,False,58.7,60.7,58.9,0.34
+44,ND,North Dakota,False,65.5,59.8,57.5,-12.21
+45,NJ,New Jersey,False,59.3,61.0,55.8,-5.9
+46,MT,Montana,False,66.1,58.6,51.6,-21.94
+47,RI,Rhode Island,False,53.8,53.4,51.6,-4.09
+48,MA,Massachusetts,False,53.6,49.6,49.8,-7.09
+49,VT,Vermont,False,61.3,58.2,49.6,-19.09
+50,NY,New York,False,49.2,48.0,46.5,-5.49

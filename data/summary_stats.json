@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-12-01 21:21 UTC",
+  "total_records": 5112,
+  "n_jurisdictions": 50,
+  "overall_mean_2015_2017": 72.89,
+  "overall_mean_2019_2021": 74.34,
+  "overall_mean_2022_2024": 73.94,
+  "pct_surge_pre_to_covid": 1.99,
+  "p_pre_to_covid": 0.04598333543139366,
+  "pct_net_pre_to_post": 1.44,
+  "p_pre_to_post": 0.3610403148336676,
+  "p_covid_to_post": 0.5250461727103467,
+  "stroke_belt_mean_2022_2024": 88.77,
+  "non_stroke_belt_mean_2022_2024": 69.76,
+  "stroke_belt_p": 3.065268586068597e-09,
+  "black_aamr_2015_2017": 99.18,
+  "white_aamr_2015_2017": 69.9,
+  "bw_ratio_2015_2017": 1.42,
+  "black_aamr_2022_2024": 106.16,
+  "white_aamr_2022_2024": 71.61,
+  "bw_ratio_2022_2024": 1.48
+}
